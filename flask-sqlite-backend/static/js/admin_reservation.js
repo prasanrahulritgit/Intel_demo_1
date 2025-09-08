@@ -1126,7 +1126,7 @@ function showToast(message, type = 'info') {
     });
 
     function launchDashboard(deviceId, ipType, reservationId) {
-        const baseUrl = 'http://localhost:3000/dashboard';
+        const baseUrl = 'http://100.64.113.21:3000/dashboard';
         const params = new URLSearchParams({
             device: deviceId,
             ip_type: ipType,
